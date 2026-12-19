@@ -34,6 +34,7 @@ The attacker commanded that the system connect back to his IP address by using t
 
 
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/0728a31a191d70a1860246a4b73a6974d7b12d52/image9.png)
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/69c48af2b475f7ac7cc9346b0c07b2f81aea7f69/image10.png)
 I went to the successful login event for the “203(.)0(.)113(.)77” on the account of “FS01” and saw that the attacker login at “June 17th 9:22 am” on the account of “Irwin.t”. The command just after the login was the same command the “DC01” account had just ran. 
 
 
