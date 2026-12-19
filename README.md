@@ -43,6 +43,7 @@ I went to the successful login event for the “203(.)0(.)113(.)77” on the acc
 I next looked in the network connection events from the FS01 account and saw that the attacker had queried and connected to his IP address “203(.)0(.)117(.)33” that was named “ync.cdn-telemetry(.)net”. 
 
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/049e66364860e787ce8e517ff5b42641b099f16b/image13.png)
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/50e74cb47242d06a0a5a229353855c671bf2ca0a/image14.png)
 I kept looking at the FS01 events and saw another process creation event. The process that was done in the command line was “\Windows\Temp\svc32.exe sekurlsa::logonpasswords”. Collecting both the hash and information from online sources I now read that the “svc32.exe” was the “mimikatz” malware and the “sekurlsa::logonpasswords” searched the system for all credentials. The attacker created a file for the taken credentials from the system named “lsass.dmp” 
 
 
