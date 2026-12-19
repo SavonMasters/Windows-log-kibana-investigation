@@ -19,6 +19,7 @@ I looked and there were 648 logs in the set and it lasted between “June 14th 2
 
 
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/f809da060c38ed0cae0b7b568ce9253bc4d7266d/image2.png)
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/3eec510d345e0ae1f84fd9948c36175ef071a7d2/image3.png)
 I then looked at the “failed logins 4625” events and seen that there was one IP address that had a good amount of the events, “203(.)0(.)113(.)77”. I seen that the IP address had attempted to get into the “DC01” account 15 times in under 54 seconds. It is looking like a possible password spraying attack. 
 
 
