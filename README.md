@@ -14,7 +14,7 @@ I got an alert for a numerical number of attacks that happened on the window net
 
               Investigation 		
 	
-
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/98e5522040d06960d87e1c20d689252bd049445a/image1.png)
 I looked and there were 648 logs in the set and it lasted between “June 14th 2026 8:00 pm and June 17th 6:00 pm”. I wanted to see the most amount of event codes so I looked at event.code and I started with “failed logins 4625”. 
 
 
