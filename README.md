@@ -21,7 +21,7 @@ I looked and there were 648 logs in the set and it lasted between “June 14th 2
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/533317e43c5fd36d312ebd1792b718d7a5a2f0ba/image6.png)
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/3eec510d345e0ae1f84fd9948c36175ef071a7d2/image3.png)
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/2bfa8887ac0cfc7955a59f2ef31853c540c33bab/image11.png)
-
+//
 
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/f809da060c38ed0cae0b7b568ce9253bc4d7266d/image2.png)
 
