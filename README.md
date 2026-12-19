@@ -50,8 +50,7 @@ I kept looking at the FS01 events and saw another process creation event. The pr
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/787f650d199976094530c91e926e6e2510387c6d/image16.png)
 The credentials that were stolen were then used to login the “svc_sql” account on “June 17th 9:34 am”. The attackers made special privileges assigned to the account “svc_sql”, created a new account “svc_backup”, reset the password of the account and added the account to the Administrators security group. 
 
-
-
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/5a9c1f826d5b08310ec2194bc100a030db4914b4/image17.png)
 Now the attacker drops another malware in the command line “C:\Windows\Temp\svc.exe” called “eicar(.)com”. 
 
 
