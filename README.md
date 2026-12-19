@@ -39,6 +39,7 @@ I went to the successful login event for the “203(.)0(.)113(.)77” on the acc
 
 
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/2bfa8887ac0cfc7955a59f2ef31853c540c33bab/image11.png)
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/d2c32c495a62e5d8c2671753c13351757c3e1608/image12.png)
 I next looked in the network connection events from the FS01 account and saw that the attacker had queried and connected to his IP address “203(.)0(.)117(.)33” that was named “ync.cdn-telemetry(.)net”. 
 
 
