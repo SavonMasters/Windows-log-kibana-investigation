@@ -47,6 +47,7 @@ I next looked in the network connection events from the FS01 account and saw tha
 I kept looking at the FS01 events and saw another process creation event. The process that was done in the command line was “\Windows\Temp\svc32.exe sekurlsa::logonpasswords”. Collecting both the hash and information from online sources I now read that the “svc32.exe” was the “mimikatz” malware and the “sekurlsa::logonpasswords” searched the system for all credentials. The attacker created a file for the taken credentials from the system named “lsass.dmp” 
 
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/17b8c8ee80936239a9d831ebe1d61d0164de3660/image15.png)
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/787f650d199976094530c91e926e6e2510387c6d/image16.png)
 The credentials that were stolen were then used to login the “svc_sql” account on “June 17th 9:34 am”. The attackers made special privileges assigned to the account “svc_sql”, created a new account “svc_backup”, reset the password of the account and added the account to the Administrators security group. 
 
 
