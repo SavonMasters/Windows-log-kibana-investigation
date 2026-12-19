@@ -54,9 +54,7 @@ The credentials that were stolen were then used to login the “svc_sql” accou
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/eb14877c597e2b689e2901e5faeb5d53554a1373/image18.png)
 Now the attacker drops another malware in the command line “C:\Windows\Temp\svc.exe” called “eicar(.)com”. 
 
-
-
-
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/fc10871d73f588b4db1c847f0b11bdc3fcc92c27/image19.png)
 Finally, the attacker sent in the command “Windows\Temp\archive.7z \\FS01\Finance\*” , the goal of this command is to extract the finance department files into a zip file. A network swap for the zip file to the IP address “203(.)0(.)113(.)88” was made and then the audit log was cleared right after the attacks took place.
 
 						Summary
