@@ -62,6 +62,7 @@ Now the attacker drops another malware in the command line “C:\Windows\Temp\sv
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/f9180f8725515f3d9d333d82c9382105fa1ea773/image24.png)
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/87a611bc529eac05798966c288a0ae954a06a208/image25.png)
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/a8b8a6c471650dad8596328dcbc69213db8c40cd/image26.png)
+![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/dc28c2911de6d9bf2f6d2dbdcd9a0872ea189953/image27.png)
 Finally, the attacker sent in the command “Windows\Temp\archive.7z \\FS01\Finance\*” , the goal of this command is to extract the finance department files into a zip file. A network swap for the zip file to the IP address “203(.)0(.)113(.)88” was made and then the audit log was cleared right after the attacks took place.
 
 						Summary
