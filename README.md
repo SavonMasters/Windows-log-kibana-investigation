@@ -1,6 +1,6 @@
 # Windows log kibana investigation
 
-              Windows log Kibana investigation 
+							Windows log Kibana investigation 
 
 Title: Windows log Kibana investigation
 
@@ -8,11 +8,11 @@ Analyst: Savon Masters
 
 Date: 12/03/2026
 
-              Summary
+							Summary
               
 I got an alert for a numerical number of attacks that happened on the window network logs. I investigated to see if the alerts were accurate. 
 
-              Investigation 	
+							Investigation 	
 			  
 ![image alt](https://github.com/SavonMasters/Windows-Kibana-log-investigation/blob/82aa64dacb0371345d3f4fdd31c7c9a8ae38e34f/image22.png)
 
